@@ -2,7 +2,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6B21A8,50:C026D3,100:EC4899&height=130&section=header&text=David%20de%20Pablo&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Robotics%20Software%20Engineering%20%40%20URJC&descAlignY=60&descSize=16" alt="Header Banner" />
 </div>
 
-<img align="right" width="155" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt="Animated Robot" />
+<img align="right" width="155" src="./assets/bmo.gif" alt="BMO" />
 
 <div align="left">
   <a href="https://github.com/davdepab">
@@ -75,7 +75,7 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 
 <p align="left">
   <img height="180" src="https://streak-stats.demolab.com?user=davdepab&hide_border=true&background=00000000&ring=D946EF&fire=D946EF&currStreakLabel=D946EF&sideNums=8B949E&currStreakNum=8B949E&dates=8B949E&sideLabels=8B949E" alt="GitHub Streak" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=davdepab&theme=radical" alt="Top Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=davdepab&theme=radical" alt="Languages by Commit" />
 </p>
 
 <p align="left">
