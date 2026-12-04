@@ -34,20 +34,19 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 #### Real-Time Embedded Systems — [P3-SETR](https://github.com/davdepab/P3-SETR)
 - **[Real-Time Coffee Machine Controller](https://github.com/davdepab/P3-SETR)** — Concurrent task scheduling (`ArduinoThread`), deterministic state management, and real-time sensor/actuator interfacing on microcontroller hardware.
 
-#### Mobile Robotics — [Robotica-movil](https://github.com/davdepab/Robotica-movil)
-- **[P1](https://github.com/davdepab/Robotica-movil/tree/main/P1)** — Differential-drive kinematics, odometry estimation, and basic motion control in ROS 2.
-- **[P2](https://github.com/davdepab/Robotica-movil/tree/main/P2)** — LiDAR and sensor data processing for environment perception in Gazebo.
-- **[P3](https://github.com/davdepab/Robotica-movil/tree/main/P3)** — Reactive local navigation and obstacle avoidance using Virtual Force Fields (VFF).
-- **[P4](https://github.com/davdepab/Robotica-movil/tree/main/P4)** — Mapping and robot localization algorithms in simulated indoor environments.
-- **[P5](https://github.com/davdepab/Robotica-movil/tree/main/P5)** — Global path planning and autonomous waypoint navigation.
-- **[P6](https://github.com/davdepab/Robotica-movil/tree/main/P6)** — Full autonomous navigation stack integration with Nav2.
-
 #### Robotics Software Architectures — [ASR](https://github.com/davdepab/ASR)
-- **[P1](https://github.com/davdepab/ASR/tree/main/P1)** — Modular ROS 2 node architecture, custom interfaces, and inter-process communication.
-- **[P2](https://github.com/davdepab/ASR/tree/main/P2)** — Reactive robot behaviors implemented with Finite State Machines (FSM).
-- **[P3](https://github.com/davdepab/ASR/tree/main/P3)** — Hierarchical task orchestration using Behavior Trees.
-- **[P4](https://github.com/davdepab/ASR/tree/main/P4)** — Sensor-driven perception and decision-making pipeline integration.
-- **[P5](https://github.com/davdepab/ASR/tree/main/P5)** — End-to-end autonomous mission execution in ROS 2 and Gazebo.
+- **[P1 — ROS 2 Environment & System Introspection](https://github.com/davdepab/ASR/tree/main/P1)** — ROS 2 Jazzy workspace setup (`colcon`), Kobuki simulation, `ros2cli` node/topic analysis, RViz2 sensor visualization, and architecture diagramming.
+- **[P2 — Reactive Bumper Teleoperation](https://github.com/davdepab/ASR/tree/main/P2)** — C++ ROS 2 node subscribing to `/events/bumper` with a 10 Hz control loop and runtime-tunable velocity parameters (`v`, `w`) on `/cmd_vel`.
+- **[P3 — 2D/3D Target Tracking & Obstacle Avoidance](https://github.com/davdepab/ASR/tree/main/P3)** — HSV color segmentation, 3D point cloud projection, TF broadcasting, dual-PID orientation/distance tracking (1–2 m), and reactive LiDAR obstacle avoidance.
+- **[P4 — Nav2 Autonomous Patrol (FSM)](https://github.com/davdepab/ASR/tree/main/P4)** — Localization and path planning with Nav2 (`navigate_to_pose`) coordinated by a Finite State Machine for autonomous waypoint patrolling.
+- **[P5 — Waiter Robot Mission (Behavior Trees)](https://github.com/davdepab/ASR/tree/main/P5)** — End-to-end service mission using `BehaviorTree.CPP`, integrating Nav2 navigation, person detection, and spoken order interaction.
+
+#### Mobile Robotics — [Robotica-movil](https://github.com/davdepab/Robotica-movil)
+- **[P1 — Autonomous Vacuum Cleaner](https://github.com/davdepab/Robotica-movil/tree/main/P1)** — Online area coverage using a Finite State Machine (FSM), laser obstacle detection, and combined linear/spiral motion patterns.
+- **[P2 — F1 Line Follower](https://github.com/davdepab/Robotica-movil/tree/main/P2)** — Vision-based autonomous racing using HSV color segmentation and dual PD controllers for steering and curve-adaptive velocity.
+- **[P3 — Local Navigation (VFF)](https://github.com/davdepab/Robotica-movil/tree/main/P3)** — Reactive obstacle avoidance via Virtual Force Fields combining normalized waypoint attraction and inverse-square 180° LiDAR repulsion.
+- **[P4 — Global Navigation (Wavefront)](https://github.com/davdepab/Robotica-movil/tree/main/P4)** — Urban path planning combining Wavefront gradient descent (`heapq`) with a BFS quadratic obstacle-proximity penalty subfield.
+- **[P5 — Laser Occupancy Grid Mapping](https://github.com/davdepab/Robotica-movil/tree/main/P5)** — Real-time probabilistic mapping using log-odds updates, vectorized 360° LiDAR raytracing, and reactive warehouse exploration.
 
 #### Sensors & Actuators — [Practicas-Sensores-y-Actuadores](https://github.com/davdepab/Practicas-Sensores-y-Actuadores)
 - **[P1 — Arduino Fundamentals](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P1)** — Digital/analog I/O configuration and microcontroller programming basics.
