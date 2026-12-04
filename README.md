@@ -2,11 +2,11 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6B21A8,50:C026D3,100:EC4899&height=130&section=header&text=David%20de%20Pablo&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Robotics%20Software%20Engineering%20%40%20URJC&descAlignY=60&descSize=16" alt="Header Banner" />
 </div>
 
-<img align="right" width="150" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Alien%20Monster.png" alt="Pixel Arcade Sprite" />
+<img align="right" width="210" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation" />
 
 <div align="left">
   <a href="https://github.com/davdepab">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=D946EF&vCenter=true&width=550&lines=Hi%2C+I'm+David+%F0%9F%91%8B;Robotics+Software+Engineering+%40+URJC;Autonomous+Mobile+Robotics+%26+Navigation;Robot+Perception+%26+Computer+Vision;Real-Time+Embedded+%26+Control+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=D946EF&vCenter=true&width=520&lines=Hi%2C+I'm+David+%F0%9F%91%8B;Robotics+Software+Engineering+%40+URJC;Autonomous+Mobile+Robotics+%26+Navigation;Robot+Perception+%26+Computer+Vision;Real-Time+Embedded+%26+Control+Systems" alt="Typing SVG" />
   </a>
 </div>
 
@@ -73,10 +73,10 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 
 ### GitHub Stats & Activity
 
-<p align="left">
-  <img height="175" src="https://streak-stats.demolab.com?user=davdepab&hide_border=true&background=00000000&ring=D946EF&fire=D946EF&currStreakLabel=D946EF&sideNums=8B949E&currStreakNum=8B949E&dates=8B949E&sideLabels=8B949E" alt="GitHub Streak" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=davdepab&theme=radical" alt="Languages by Commit" />
-</p>
+<div align="center">
+  <img height="180" src="https://streak-stats.demolab.com?user=davdepab&hide_border=true&background=00000000&ring=D946EF&fire=D946EF&currStreakLabel=D946EF&sideNums=8B949E&currStreakNum=8B949E&dates=8B949E&sideLabels=8B949E" alt="GitHub Streak" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=davdepab&theme=radical" alt="Languages by Commit" />
+</div>
 
 <div align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=davdepab&theme=radical" alt="Profile Activity & Contributions" />
