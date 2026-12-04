@@ -29,11 +29,36 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 
 ---
 
-### Featured Projects
+### Projects & Lab Modules
 
-- **[VFF Autonomous Navigation](https://github.com/davdepab)** — Reactive obstacle avoidance and local navigation implemented in ROS 2 using Virtual Force Fields.
-- **[Real-Time Embedded Controller](https://github.com/davdepab)** — Concurrent task scheduling (`ArduinoThread`) and hardware interfacing on microcontroller architectures.
-- **[Sensors & Actuators Suite](https://github.com/davdepab/Practicas-Sensores-y-Actuadores)** — Low-level interfacing and control algorithms across 9 hardware modules (encoders, ultrasonic, servo, force, and environmental sensors).
+#### Real-Time Embedded Systems — [P3-SETR](https://github.com/davdepab/P3-SETR)
+- **[Real-Time Coffee Machine Controller](https://github.com/davdepab/P3-SETR)** — Concurrent task scheduling (`ArduinoThread`), deterministic state management, and real-time sensor/actuator interfacing on microcontroller hardware.
+
+#### Mobile Robotics — [Robotica-movil](https://github.com/davdepab/Robotica-movil)
+- **[P1](https://github.com/davdepab/Robotica-movil/tree/main/P1)** — Differential-drive kinematics, odometry estimation, and basic motion control in ROS 2.
+- **[P2](https://github.com/davdepab/Robotica-movil/tree/main/P2)** — LiDAR and sensor data processing for environment perception in Gazebo.
+- **[P3](https://github.com/davdepab/Robotica-movil/tree/main/P3)** — Reactive local navigation and obstacle avoidance using Virtual Force Fields (VFF).
+- **[P4](https://github.com/davdepab/Robotica-movil/tree/main/P4)** — Mapping and robot localization algorithms in simulated indoor environments.
+- **[P5](https://github.com/davdepab/Robotica-movil/tree/main/P5)** — Global path planning and autonomous waypoint navigation.
+- **[P6](https://github.com/davdepab/Robotica-movil/tree/main/P6)** — Full autonomous navigation stack integration with Nav2.
+
+#### Robotics Software Architectures — [ASR](https://github.com/davdepab/ASR)
+- **[P1](https://github.com/davdepab/ASR/tree/main/P1)** — Modular ROS 2 node architecture, custom interfaces, and inter-process communication.
+- **[P2](https://github.com/davdepab/ASR/tree/main/P2)** — Reactive robot behaviors implemented with Finite State Machines (FSM).
+- **[P3](https://github.com/davdepab/ASR/tree/main/P3)** — Hierarchical task orchestration using Behavior Trees.
+- **[P4](https://github.com/davdepab/ASR/tree/main/P4)** — Sensor-driven perception and decision-making pipeline integration.
+- **[P5](https://github.com/davdepab/ASR/tree/main/P5)** — End-to-end autonomous mission execution in ROS 2 and Gazebo.
+
+#### Sensors & Actuators — [Practicas-Sensores-y-Actuadores](https://github.com/davdepab/Practicas-Sensores-y-Actuadores)
+- **[P1 — Arduino Fundamentals](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P1)** — Digital/analog I/O configuration and microcontroller programming basics.
+- **[P2 — RGB LED Control](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P2)** — PWM signal generation and color mixing control.
+- **[P3 — Push-Button Interfacing](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P3)** — Digital input reading, pull-up/pull-down logic, and software debouncing.
+- **[P4 — Rotary Encoder](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P4)** — Quadrature pulse decoding for angular position and direction tracking.
+- **[P5 — Ultrasonic Sensor](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P5)** — Time-of-flight distance measurement and echo filtering.
+- **[P6 — Reed Switch](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P6)** — Magnetic field detection and state-change event handling.
+- **[P7 — Humidity Sensor](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P7)** — Environmental data acquisition and calibration routines.
+- **[P8 — Force & Presence Sensing](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P8)** — Analog resistance measurement and threshold-based presence detection.
+- **[P9 — Servo Motor Control](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P9)** — Closed-loop angular positioning via PWM control signals.
 
 ---
 
