@@ -7,7 +7,7 @@
 I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos University (URJC), focused on autonomous mobile robotics, sensor integration, and real-time embedded control.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
+  <a href="https://www.linkedin.com/in/david-de-pablo-362947244/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:YOUR.EMAIL@EXAMPLE.COM">
