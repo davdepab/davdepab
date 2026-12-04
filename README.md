@@ -1,12 +1,12 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6B21A8,50:C026D3,100:EC4899&height=130&section=header&text=David%20de%20Pablo&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Robotics%20Software%20Engineering%20%40%20URJC&descAlignY=60&descSize=16" alt="Header Banner" />
+  <img width="100%" src="./assets/matrix-header.svg" alt="Matrix Header Banner" />
 </div>
 
-<img align="right" width="210" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding Animation" />
+<br />
 
 <div align="left">
   <a href="https://github.com/davdepab">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=D946EF&vCenter=true&width=520&lines=Hi%2C+I'm+David+%F0%9F%91%8B;Robotics+Software+Engineering+%40+URJC;Autonomous+Mobile+Robotics+%26+Navigation;Robot+Perception+%26+Computer+Vision;Real-Time+Embedded+%26+Control+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=D946EF&vCenter=true&width=620&lines=Hi%2C+I'm+David+%F0%9F%91%8B;Robotics+Software+Engineering+%40+URJC;Autonomous+Mobile+Robotics+%26+Navigation;Robot+Perception+%26+Computer+Vision;Real-Time+Embedded+%26+Control+Systems" alt="Typing SVG" />
   </a>
 </div>
 
@@ -20,8 +20,6 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
     <img src="https://img.shields.io/badge/Email-D946EF?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
-<br clear="both" />
 
 ---
 
@@ -82,6 +80,8 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=davdepab&theme=radical" alt="Profile Activity & Contributions" />
 </div>
 
+<br />
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6B21A8,50:C026D3,100:EC4899&height=90&section=footer" alt="Footer Banner" />
+  <img width="100%" src="./assets/matrix-footer.svg" alt="Matrix Footer Banner" />
 </div>
