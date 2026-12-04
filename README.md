@@ -2,7 +2,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6B21A8,50:C026D3,100:EC4899&height=130&section=header&text=David%20de%20Pablo&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Robotics%20Software%20Engineering%20%40%20URJC&descAlignY=60&descSize=16" alt="Header Banner" />
 </div>
 
-<img align="right" width="155" src="https://media.giphy.com/media/pO4UHglOY2vII/giphy.gif" alt="BMO" />
+<img align="right" width="150" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Alien%20Monster.png" alt="Pixel Arcade Sprite" />
 
 <div align="left">
   <a href="https://github.com/davdepab">
@@ -30,6 +30,7 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-283593?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logoColor=white)
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
@@ -72,9 +73,10 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 
 ### GitHub Stats & Activity
 
-<div align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=davdepab&hide_border=true&background=00000000&ring=D946EF&fire=D946EF&currStreakLabel=D946EF&sideNums=8B949E&currStreakNum=8B949E&dates=8B949E&sideLabels=8B949E" alt="GitHub Streak" />
-</div>
+<p align="left">
+  <img height="175" src="https://streak-stats.demolab.com?user=davdepab&hide_border=true&background=00000000&ring=D946EF&fire=D946EF&currStreakLabel=D946EF&sideNums=8B949E&currStreakNum=8B949E&dates=8B949E&sideLabels=8B949E" alt="GitHub Streak" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davdepab&langs_count=20&layout=compact&hide_border=true&title_color=D946EF&text_color=8B949E&bg_color=00000000" alt="Languages Used" />
+</p>
 
 <div align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=davdepab&theme=radical" alt="Profile Activity & Contributions" />
