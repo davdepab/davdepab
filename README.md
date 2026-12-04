@@ -75,7 +75,7 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 
 <p align="left">
   <img height="175" src="https://streak-stats.demolab.com?user=davdepab&hide_border=true&background=00000000&ring=D946EF&fire=D946EF&currStreakLabel=D946EF&sideNums=8B949E&currStreakNum=8B949E&dates=8B949E&sideLabels=8B949E" alt="GitHub Streak" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davdepab&langs_count=20&layout=compact&hide_border=true&title_color=D946EF&text_color=8B949E&bg_color=00000000" alt="Languages Used" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=davdepab&theme=radical" alt="Languages by Commit" />
 </p>
 
 <div align="center">
