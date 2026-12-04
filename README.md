@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="./assets/matrix-header.svg" alt="Matrix Header Banner" />
+  <img width="100%" src="./matrix-header.svg" alt="Matrix Header Banner" />
 </div>
 
 <br />
@@ -83,5 +83,5 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 <br />
 
 <div align="center">
-  <img width="100%" src="./assets/matrix-footer.svg" alt="Matrix Footer Banner" />
+  <img width="100%" src="./matrix-footer.svg" alt="Matrix Footer Banner" />
 </div>
