@@ -1,6 +1,6 @@
 <div align="left">
   <a href="https://github.com/davdepab">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=10B981&vCenter=true&width=620&lines=Hi%2C+I'm+David+%F0%9F%91%8B;3rd-Year+Robotics+Software+Engineering+%40+URJC;Autonomous+Navigation+%26+ROS+2;Real-Time+Embedded+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=10B981&vCenter=true&width=620&lines=Hi%2C+I'm+David+%F0%9F%91%8B;3rd-Year+Robotics+Software+Engineering+at+URJC;Autonomous+Navigation+with+ROS+2+and+Gazebo;Real-Time+Embedded+Systems" alt="Typing SVG" />
   </a>
 </div>
 
@@ -10,7 +10,7 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
   <a href="https://www.linkedin.com/in/david-de-pablo-362947244/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR.EMAIL@EXAMPLE.COM">
+  <a href="mailto:davdepab@gmail.com">
     <img src="https://img.shields.io/badge/Email-10B981?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
