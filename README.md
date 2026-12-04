@@ -6,7 +6,7 @@
 
 <div align="left">
   <a href="https://github.com/davdepab">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=D946EF&vCenter=true&width=560&lines=Hi%2C+I'm+David+%F0%9F%91%8B;3rd-Year+Robotics+Software+Engineering;Autonomous+Navigation+with+ROS+2+%26+Gazebo;Real-Time+Embedded+Systems+%26+Control" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=D946EF&vCenter=true&width=550&lines=Hi%2C+I'm+David+%F0%9F%91%8B;Robotics+Software+Engineering+%40+URJC;Autonomous+Mobile+Robotics+%26+Navigation;Robot+Perception+%26+Computer+Vision;Real-Time+Embedded+%26+Control+Systems" alt="Typing SVG" />
   </a>
 </div>
 
@@ -28,7 +28,9 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 ### Tech Stack
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-283593?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logoColor=white)
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
