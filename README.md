@@ -37,36 +37,6 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 
 ---
 
-### Simulation Highlights
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/davdepab/Robotica-movil/tree/main/P2">
-        <img src="https://github.com/user-attachments/assets/8154ccd8-b591-48ef-92ad-d05e1ac1ccfb" height="165" alt="F1 Line Follower" />
-      </a>
-      <br />
-      <sub><b>Vision-Based F1 Racing</b><br />HSV segmentation & dual PD control</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/davdepab/Robotica-movil/tree/main/P3">
-        <img src="https://github.com/user-attachments/assets/d86c7829-4e8d-4e8d-93ea-fb2d8fe38639" height="165" alt="VFF Navigation" />
-      </a>
-      <br />
-      <sub><b>Local Obstacle Avoidance (VFF)</b><br />180° LiDAR repulsion & vector fields</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/davdepab/Robotica-movil/tree/main/P4">
-        <img src="https://github.com/user-attachments/assets/ed9b25bd-77fe-4ffe-b8ed-35a652df9f98" height="165" alt="Wavefront Global Planning" />
-      </a>
-      <br />
-      <sub><b>Global Path Planning</b><br />Wavefront gradient & BFS cost subfield</sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ### Projects & Lab Modules
 
 #### Real-Time Embedded Systems — [P3-SETR](https://github.com/davdepab/P3-SETR)
@@ -87,20 +57,18 @@ I'm a 3rd-year **Robotics Software Engineering** student at Rey Juan Carlos Univ
 - **[P5 — Laser Occupancy Grid Mapping](https://github.com/davdepab/Robotica-movil/tree/main/P5)** — Real-time probabilistic mapping using log-odds updates, vectorized 360° LiDAR raytracing, and reactive warehouse exploration.
 
 #### Sensors & Actuators — [Practicas-Sensores-y-Actuadores](https://github.com/davdepab/Practicas-Sensores-y-Actuadores)
-<details>
-  <summary><b>Click to expand all 9 hardware modules (P1 – P9)</b></summary>
-  <br />
 
-  - **[P1 — Arduino Fundamentals](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P1)** — Digital/analog I/O configuration and microcontroller programming basics.
-  - **[P2 — RGB LED Control](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P2)** — PWM signal generation and color mixing control.
-  - **[P3 — Push-Button Interfacing](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P3)** — Digital input reading, pull-up/pull-down logic, and software debouncing.
-  - **[P4 — Rotary Encoder](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P4)** — Quadrature pulse decoding for angular position and direction tracking.
-  - **[P5 — Ultrasonic Sensor](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P5)** — Time-of-flight distance measurement and echo filtering.
-  - **[P6 — Reed Switch](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P6)** — Magnetic field detection and state-change event handling.
-  - **[P7 — Humidity Sensor](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P7)** — Environmental data acquisition and calibration routines.
-  - **[P8 — Force & Presence Sensing](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P8)** — Analog resistance measurement and threshold-based presence detection.
-  - **[P9 — Servo Motor Control](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P9)** — Closed-loop angular positioning via PWM control signals.
-</details>
+
+- **[P1 — Arduino Fundamentals](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P1)** — Digital/analog I/O configuration and microcontroller programming basics.
+- **[P2 — RGB LED Control](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P2)** — PWM signal generation and color mixing control.
+- **[P3 — Push-Button Interfacing](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P3)** — Digital input reading, pull-up/pull-down logic, and software debouncing.
+- **[P4 — Rotary Encoder](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P4)** — Quadrature pulse decoding for angular position and direction tracking.
+- **[P5 — Ultrasonic Sensor](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P5)** — Time-of-flight distance measurement and echo filtering.
+- **[P6 — Reed Switch](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P6)** — Magnetic field detection and state-change event handling.
+- **[P7 — Humidity Sensor](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P7)** — Environmental data acquisition and calibration routines.
+- **[P8 — Force & Presence Sensing](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P8)** — Analog resistance measurement and threshold-based presence detection.
+- **[P9 — Servo Motor Control](https://github.com/davdepab/Practicas-Sensores-y-Actuadores/tree/main/P9)** — Closed-loop angular positioning via PWM control signals.
+
 
 ---
 
