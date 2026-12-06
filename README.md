@@ -2,6 +2,9 @@
   <img width="100%" src="./assets/matrix-header.svg" alt="Matrix Header Banner" />
 </div>
 
+  <img src="https://raw.githubusercontent.com/davdepab/davdepab/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+
+
 <br />
 
 <div align="left">
